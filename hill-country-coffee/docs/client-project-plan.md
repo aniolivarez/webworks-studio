@@ -143,13 +143,13 @@ Renee needs a way to easily read and navigate content so that she can plan a vis
 
 Rank the most important things visitors need to accomplish.
 
-| Priority | User Task | Primary Persona(s) | Why It Matters |
-| -------- | --------- | ------------------ | -------------- |
-| 1        |           |                    |                |
-| 2        |           |                    |                |
-| 3        |           |                    |                |
-| 4        |           |                    |                |
-| 5        |           |                    |                |
+| Priority                             | User Task                                                                              | Primary Persona(s)  | Why It Matters                                                                                                                                |
+| ------------------------------------ | -------------------------------------------------------------------------------------- | ------------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1 Find information about the company | Using the navigation bar and/or scanning and reading page content                      | Maya, Daniel, Renee | Inability to easily find information may lead to user error or someone deciding to leave the site                                             |
+| 2 Find location info                 | Finding sections that suggest the content, reading the page content                    | Maya, Daniel        | Allows the user to find the info needed to visit the establishment                                                                            |
+| 3 Review menu                        | Navigate to menu page/section, scanning or reading menu content                        | Maya, Renee         | Let's a potential customer see if the menu offers what they are looking for                                                                   |
+| 4 Understand coffee shop atmosphere  | Find and scan/read content that describes the company                                  | Daniel, Renee       | This information can inform a site user on if the place has the environment and values they are searching for                                 |
+| 5 Use site easily                    | Be able to navigate, scan/read content, and understand organization without struggling | Maya, Daniel, Renee | Inability to use the site easily can lead a user away from it or not trust the legitimacy of the site or company, as well as cause user error |
 
 ---
 
@@ -159,13 +159,13 @@ Identify the content the client has supplied, what is still missing, and how rel
 
 At this stage, focus on **content and purpose**, not page layout.
 
-| Content / Proposed Section  | Primary Purpose | Primary User Task | Supplied Content / Assets | Missing / Needed | MVP or Future |
-| --------------------------- | --------------- | ----------------- | ------------------------- | ---------------- | ------------- |
-| Home / introductory content |                 |                   |                           |                  |               |
-|                             |                 |                   |                           |                  |               |
-|                             |                 |                   |                           |                  |               |
-|                             |                 |                   |                           |                  |               |
-|                             |                 |                   |                           |                  |               |
+| Content / Proposed Section          | Primary Purpose                                                                                 | Primary User Task                                                         | Supplied Content / Assets                 | Missing / Needed                                                                                   | MVP or Future |
+| ----------------------------------- | ----------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------- | ----------------------------------------- | -------------------------------------------------------------------------------------------------- | ------------- |
+| Home / introductory content         | Quickly introduce user to company and site purpose                                              | Understand company and site                                               | Company description, brand statement, CTA | Any potential photography needed                                                                   | MVP           |
+| Menu                                | Provide user with list of items offered by company                                              | Navigate and look through menu for items relevant to them                 | Menu categories                           | Specific menu items and menu descriptions, potential dietary and allergen information, photography | MVP           |
+| Cafe/Location information and hours | Inform user on where to visit cafe and when                                                     | Learn where and when the establishment can be visited                     | Instructions for location information     | Confirmed location(s) and hours                                                                    | MVP           |
+| About company/company values        | Gives user deeper information about the cafe/company and its values beyond a basic introduction | Learn more about the atmosphere, values, and information of the company   | Instructions for about content and values | Finalized about description and explanation of values, potential social links                      | MVP           |
+| Online table/visit reservations     | Allow a site user to plan and reserve their trip to the cafe ahead of time                      | Choose desired plan options and reserve the table using forms on the site | CTA                                       | Reservation form options and content                                                               | Future        |
 
 Add rows if necessary.
 
@@ -173,7 +173,7 @@ Add rows if necessary.
 
 Briefly explain the major content groups you identified and why related information belongs together.
 
-[Write your explanation here.]
+Introductory content belongs on the home page as it works best to inform those arriving to the site through the home page the purpose of the site and company. The menu is necessary for potential customers to find if the cafe has the items they want. Location and hours can go together so that site users can find everything they need for visting the cafe in person in one spot. Extra about the company and values can go separately for users who want to learn more about the company, while not taking up space on the introductory page for others.
 
 ---
 
@@ -181,12 +181,12 @@ Briefly explain the major content groups you identified and why related informat
 
 Write testable statements beginning with **The site must...**
 
-1. The site must...
-2. The site must...
-3. The site must...
-4. The site must...
-5. The site must...
-6. The site must...
+1. The site must be easy to scan and navigate
+2. The site must be accessible
+3. The site must be responsive
+4. The site must give a user all the information needed to understand the company
+5. The site must give a user all the information needed to visit the cafe
+6. The site must make sense no matter what page someone starts on
 
 Add additional requirements only when they are supported by the project.
 
@@ -200,43 +200,43 @@ At minimum, address:
 
 ## Semantic Structure
 
-[Requirement.]
+Must follow clear and sensical hierarchy for code readability, proper function, and assistive technology
 
 ## Heading Structure
 
-[Requirement.]
+Should follow a logical order with clearly described headings for easy page navigation
 
 ## Keyboard Access
 
-[Requirement.]
+All interactable elements and content should be operable with a keyboard, without needing a mouse to work
 
 ## Visible Focus
 
-[Requirement.]
+Keyboard interaction with elements should be easily visible
 
 ## Color Contrast
 
-[Requirement.]
+All readable text should be in a color that has sufficient contrast from the background
 
 ## Images / Alternative Text
 
-[Requirement.]
+Image content should have alternative text descriptions that convey the information communicated in the image
 
 ## Links & Buttons
 
-[Requirement.]
+Links and buttons must use clear labels/text that communicate their function, and should stand out from the content that is not interactable
 
 ## Responsive Reflow / Zoom
 
-[Requirement.]
+Site content should respond to changes in screen width and browser zoom without anything being hidden, lost, or incorrectly displayed
 
 ## Interactive Components / Forms
 
-[Requirement, or explain if not currently in MVP.]
+Should be interactable with keyboard, have clear labels and text, and be in logical order
 
 ## Accessibility QA
 
-[How will accessibility be checked before final delivery?]
+Accessibility will be checked by using accessibility checkers such as the ones built into a browser,, and manual testing of keyboard interaction, layout responsiveness, and navigating the site with user tasks in mind
 
 ---
 
@@ -244,15 +244,15 @@ At minimum, address:
 
 List the smallest responsible final site that meets priority goals.
 
-- [ ]
-- [ ]
-- [ ]
-- [ ]
-- [ ]
+- [x] Home page that introduces users to purpose of company and site
+- [x] Menu with all items offered by the cafe
+- [x] Locations and hours provided and easy to find for users
+- [x] Information about cafe atmosphere and company values
+- [x] Site should be accessible and responsive
 
 Explain briefly why this scope is achievable and sufficient:
 
-[Write your explanation.]
+This scope is sufficient as it meets the priority goals outlined in the client brief. It also addresses primary user goals and tasks so that the site will have all information needed organized in such a way that user error is minimized.
 
 ---
 
@@ -260,11 +260,11 @@ Explain briefly why this scope is achievable and sufficient:
 
 Record useful ideas that are not required for this course launch.
 
-| Idea | Why It Is Not in the MVP |
-| ---- | ------------------------ |
-|      |                          |
-|      |                          |
-|      |                          |
+| Idea                         | Why It Is Not in the MVP                                                                                                                                                                           |
+| ---------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Online form for reservations | While this would further assist with letting users specifically plan out their trip to the cafe, it is not a primary goal of the business to have such a form and not necessary to meet user goals |
+|                              |                                                                                                                                                                                                    |
+|                              |                                                                                                                                                                                                    |
 
 Remember: out of scope does not mean “bad idea.”
 
@@ -289,18 +289,18 @@ You may use an indented text sitemap, a simple diagram, or another clear format 
 
 ```text
 Home
-├── [Page]
-├── [Page]
-│   ├── [Child page, if needed]
-│   └── [Child page, if needed]
-└── [Page]
+├── [Menu]
+├── [Location]
+│   ├── [Open hours]
+└── [About]
+    └── [Values]
 ```
 
 ## Information Architecture Rationale
 
 In a short paragraph, explain how this structure supports the priority user tasks and keeps important information easy to find.
 
-[Write your explanation here.]
+This structure contains the primary pages for content necessary for the site. Child pages relate to the content on their parent page in an understandable way so that associated content is easy to find. This supports user tasks by providing easy navigation to all areas of content that may be necessary for the user's goals.
 
 ---
 
@@ -311,32 +311,37 @@ Choose technologies based on project needs.
 ## HTML
 
 **Approach:**
-
-**Reason:**
+Will use semantic markup, logical organization, and accessible attributes to create foundation of site
+\*\*Reason:
+This will make both using the site and later editing the site easier and accessible
 
 ## CSS
 
 **Approach / framework, if any:**
-
+Use responsive and accessible styling and organize code in relation to HTML organization
 **Reason:**
+Responsiveness and accessibility are needed for the site, and organization makes things easier to find and edit in the code
 
 ## JavaScript
 
-**Needed?** Yes / No / Limited
-
+**Needed?
+No
 **Planned use:**
-
-**Reason:**
+None
+**Reason:\*\*
+The current client brief and goals do not seem to outline anything that necessarily requires Javascript for implementation
 
 ## Libraries / Components
 
 **Needed?**
-
+Not necessarily, but may be helpful depending on what visual presentation the client wants
 **If yes, what and why?**
+Unless further, specific details are given about specific wants the client has for how content appears, a library may or may not be advantageous to use
 
 ## GitHub / Deployment
 
 **Approach:**
+Commit important changes during production of site, and sync them with Github repository to allow for hosting of site pages
 
 ## Technologies Considered but Not Selected
 
@@ -348,12 +353,12 @@ Choose technologies based on project needs.
 
 Plan the major checkpoints for the remaining client-project sprints. Keep these at the milestone level rather than listing every small task.
 
-| Milestone             | What Should Be True at This Point | Key Dependency |
-| --------------------- | --------------------------------- | -------------- |
-| Production ready      |                                   |                |
-| Core site built       |                                   |                |
-| QA / refinement ready |                                   |                |
-| Final delivery ready  |                                   |                |
+| Milestone             | What Should Be True at This Point                                         | Key Dependency                                                                        |
+| --------------------- | ------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- |
+| Production ready      | Primary goals, user takes, and decisions should be identified and defined | Client brief, client and user goals                                                   |
+| Core site built       | Foundation of site should be built and navigatable for user tasks         | Completed project plan                                                                |
+| QA / refinement ready | All content and branded appearance should be complete and implemented     | Client supplied content and visual brand direction                                    |
+| Final delivery ready  | Site is fully complete for delivery to client                             | Bugs are fixed, site layout is responsive, and all accessibility requirements are met |
 
 ---
 
@@ -361,11 +366,11 @@ Plan the major checkpoints for the remaining client-project sprints. Keep these 
 
 Identify at least three.
 
-| Risk / Dependency | Impact              | Likelihood          | Response / Mitigation |
-| ----------------- | ------------------- | ------------------- | --------------------- |
-|                   | Low / Medium / High | Low / Medium / High |                       |
-|                   | Low / Medium / High | Low / Medium / High |                       |
-|                   | Low / Medium / High | Low / Medium / High |                       |
+| Risk / Dependency     | Impact | Likelihood | Response / Mitigation                                                                                                                                                                                     |
+| --------------------- | ------ | ---------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Unresponsive layout   | High   | Low        | Layout should not struggle with lack of responsiveness as long as focus on responsive layout is kept during development                                                                                   |
+| Lack of accessibility | High   | Medium     | Accessibility should be kept in mind during development and will be tested, but there is still possibility for things such as aria labels needed for accessibility slipping under the radar               |
+| Unclear requirements  | Medium | Medium     | The basic site can be created even if some exact information is missing from client. However, this might make the final delivery unsatisfying to the client and cause the site to not achieve its purpose |
 
 ---
 
@@ -379,16 +384,16 @@ Use:
 - **Effort:** Small / Medium / Large
 - **Status:** To Do
 
-| Task | Priority | Effort | Dependency | Status |
-| ---- | -------- | ------ | ---------- | ------ |
-|      |          |        |            | To Do  |
-|      |          |        |            | To Do  |
-|      |          |        |            | To Do  |
-|      |          |        |            | To Do  |
-|      |          |        |            | To Do  |
-|      |          |        |            | To Do  |
-|      |          |        |            | To Do  |
-|      |          |        |            | To Do  |
+| Task                                      | Priority | Effort | Dependency                                                                                 | Status |
+| ----------------------------------------- | -------- | ------ | ------------------------------------------------------------------------------------------ | ------ |
+| Build HTML structure of site              | High     | Medium | Project plan                                                                               | To Do  |
+| Stylize site according to brand direction | High     | Medium | Client supplied brand direction                                                            | To Do  |
+| Implement all finalized site content      | High     | Small  | Client supplied content (text, images, etc)                                                | To Do  |
+| Ensure site responsiveness                | High     | Medium | Site's response to different widths and zoom                                               | To Do  |
+| Ensure site accessibility                 | High     | Large  | Multiple checks and testing to verify accessibility                                        | To Do  |
+| Final check and delivery                  | High     | Small  | Site meets all content, responsiveness, and accessibility requirements and lacks code bugs | To Do  |
+|                                           |          |        |                                                                                            | To Do  |
+|                                           |          |        |                                                                                            | To Do  |
 
 Add rows as necessary.
 
@@ -403,20 +408,20 @@ Before Hill Country Coffee can be considered complete:
 - [x] Required MVP content is present.
 - [x] Client facts have not been invented.
 - [x] Content has been proofread.
-- [x] [Add project-specific item.]
+- [x] Client goals have been followed.
 
 ## Responsive Design
 
 - [x] Required pages work at narrow and wide viewport sizes.
 - [x] Content reflows without horizontal scrolling caused by the layout.
-- [x] [Add project-specific item.]
+- [x] Site works even at increased zoom.
 
 ## Functionality
 
 - [x] Navigation works.
 - [x] Required interactive components work.
 - [x] Links are tested.
-- [x] [Add project-specific item.]
+- [x] User tasks can be easily completed.
 
 ## Accessibility
 
@@ -428,20 +433,20 @@ Before Hill Country Coffee can be considered complete:
 - [x] Meaningful images have appropriate alternative text.
 - [x] Links/buttons have understandable labels.
 - [x] Responsive reflow/zoom has been checked.
-- [x] [Add project-specific item.]
+- [x] Alt text is added to images.
 
 ## QA
 
 - [x] Required pages have been tested.
 - [x] More than one viewport size has been tested.
-- [x] [Add browser/device checks appropriate to your plan.]
+- [x] More than one zoom amount has been tested.
 
 ## GitHub & Handoff
 
 - [x] Current source files are pushed to GitHub.
 - [x] README documentation is complete.
 - [x] Final project link works.
-- [x] [Add project-specific item.]
+- [x] GitHub pages display and operate correctly.
 
 ---
 
@@ -449,7 +454,7 @@ Before Hill Country Coffee can be considered complete:
 
 Record anything that would need client/instructor clarification.
 
-1.
+1. I have none as of now
 2.
 3.
 
