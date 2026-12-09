@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Menu</title>
+    <meta name="description" content="Hill Country Coffee menu" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <script src="js/script.js" defer></script>
+    <script
+      defer
+      src="https://cdn.jsdelivr.net/npm/alpinejs@3.17.1/dist/cdn.min.js"
+    ></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html">Hill Country Coffee</a>
+
+        <nav aria-label="Primary navigation">
+          <ul class="nav-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html" aria-current="page">Menu</a></li>
+            <li><a href="location.html">Location</a></li>
+            <li><a href="about.html">About</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main x-data="{filter: 'all'}">
+      <section class="hero">
+        <div class="container">
+          <h1>Menu</h1>
+          <div class="nav-list">
+            <button
+              type="button"
+              @click="filter = 'all'"
+              :class="filter === 'all' ? 'ctabtn' : 'chosen'"
+            >
+              View full menu
+            </button>
+            <button
+              type="button"
+              @click="filter = 'coffee'"
+              :class="filter === 'coffee' ? 'ctabtn' : 'chosen'"
+            >
+              View Espresso &amp; Coffee
+            </button>
+            <button
+              type="button"
+              @click="filter = 'other'"
+              :class="filter === 'other' ? 'ctabtn' : 'chosen'"
+            >
+              View Tea &amp; Other Drinks
+            </button>
+            <button
+              type="button"
+              @click="filter = 'food'"
+              :class="filter === 'food' ? 'ctabtn' : 'chosen'"
+            >
+              View Café Food
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section
+        x-show="filter === 'all' || filter === 'coffee'"
+        data-category="coffee"
+        class="container"
+      >
+        <h2>Espresso &amp; Coffee</h2>
+        <div class="cardsection">
+          <div class="menucard">
+            <img src="images/placeholder.png" />
+            <h3>Espresso</h3>
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua.
+            </p>
+            <p>$0.00</p>
+          </div>
+          <div class="menucard">
+            <img src="images/placeholder.png" />
+            <h3>Americano</h3>
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua.
+            </p>
+            <p>$0.00</p>
+          </div>
+          <div class="menucard">
+            <img src="images/placeholder.png" />
+            <h3>Cappuccino</h3>
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua.
+            </p>
+            <p>$0.00</p>
+          </div>
+          <div class="menucard">
+            <img src="images/placeholder.png" />
+            <h3>Latte</h3>
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua.
+            </p>
+            <p>$0.00</p>
+          </div>
+          <div class="menucard">
+            <img src="images/placeholder.png" />
+            <h3>Mocha</h3>
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua.
+            </p>
+            <p>$0.00</p>
+          </div>
+          <div class="menucard">
+            <img src="images/placeholder.png" />
+            <h3>Drip Coffee</h3>
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua.
+            </p>
+            <p>$0.00</p>
+          </div>
+          <div class="menucard">
+            <img src="images/placeholder.png" />
+            <h3>Cold Brew</h3>
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua.
+            </p>
+            <p>$0.00</p>
+          </div>
+        </div>
+      </section>
+
+      <section
+        x-show="filter === 'all' || filter === 'other'"
+        data-category="other"
+        class="container"
+      >
+        <h2>Tea &amp; Other Drinks</h2>
+        <div class="cardsection">
+          <div class="menucard">
+            <img src="images/placeholder.png" />
+            <h3>Hot Tea</h3>
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua.
+            </p>
+            <p>$0.00</p>
+          </div>
+          <div class="menucard">
+            <img src="images/placeholder.png" />
+            <h3>Iced Tea</h3>
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua.
+            </p>
+            <p>$0.00</p>
+          </div>
+          <div class="menucard">
+            <img src="images/placeholder.png" />
+            <h3>Chai</h3>
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua.
+            </p>
+            <p>$0.00</p>
+          </div>
+          <div class="menucard">
+            <img src="images/placeholder.png" />
+            <h3>Hot Chocolate</h3>
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua.
+            </p>
+            <p>$0.00</p>
+          </div>
+          <div class="menucard">
+            <img src="images/placeholder.png" />
+            <h3>Seasonal Beverages</h3>
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua.
+            </p>
+            <p>$0.00</p>
+          </div>
+        </div>
+      </section>
+
+      <section
+        x-show="filter === 'all' || filter === 'food'"
+        data-category="food"
+        class="container"
+      >
+        <h2>Café Food</h2>
+        <div class="cardsection">
+          <div class="menucard">
+            <img src="images/placeholder.png" />
+            <h3>Breakfast Pastries</h3>
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua.
+            </p>
+            <p>$0.00</p>
+          </div>
+          <div class="menucard">
+            <img src="images/placeholder.png" />
+            <h3>Breakfast Sandwhiches</h3>
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua.
+            </p>
+            <p>$0.00</p>
+          </div>
+          <div class="menucard">
+            <img src="images/placeholder.png" />
+            <h3>Toasts</h3>
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua.
+            </p>
+            <p>$0.00</p>
+          </div>
+          <div class="menucard">
+            <img src="images/placeholder.png" />
+            <h3>Grab-and-go lunch items</h3>
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua.
+            </p>
+            <p>$0.00</p>
+          </div>
+          <div class="menucard">
+            <img src="images/placeholder.png" />
+            <h3>Rotating baked goods</h3>
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua.
+            </p>
+            <p>$0.00</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section container">
+        <a href="location.html" class="ctabtn">Find a Location</a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p><strong>Hill Country Coffee</strong></p>
+      </div>
+    </footer>
+  </body>
+</html>
