@@ -13,8 +13,8 @@
     ></script>
   </head>
   <body>
-    <header class="site-header">
-      <div class="container header-inner">
+    <header>
+      <div class="container headernav">
         <a class="brand" href="index.html">Hill Country Coffee</a>
 
         <nav aria-label="Primary navigation">
@@ -36,28 +36,28 @@
             <button
               type="button"
               @click="filter = 'all'"
-              :class="filter === 'all' ? 'ctabtn' : 'chosen'"
+              :class="filter === 'all' ? 'chosen' : 'ctabtn'"
             >
               View full menu
             </button>
             <button
               type="button"
               @click="filter = 'coffee'"
-              :class="filter === 'coffee' ? 'ctabtn' : 'chosen'"
+              :class="filter === 'coffee' ? 'chosen' : 'ctabtn'"
             >
               View Espresso &amp; Coffee
             </button>
             <button
               type="button"
               @click="filter = 'other'"
-              :class="filter === 'other' ? 'ctabtn' : 'chosen'"
+              :class="filter === 'other' ? 'chosen' : 'ctabtn'"
             >
               View Tea &amp; Other Drinks
             </button>
             <button
               type="button"
               @click="filter = 'food'"
-              :class="filter === 'food' ? 'ctabtn' : 'chosen'"
+              :class="filter === 'food' ? 'chosen' : 'ctabtn'"
             >
               View Café Food
             </button>
@@ -253,7 +253,7 @@
       </section>
     </main>
 
-    <footer class="site-footer">
+    <footer>
       <div class="container">
         <p><strong>Hill Country Coffee</strong></p>
       </div>
