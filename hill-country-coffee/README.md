@@ -15,16 +15,14 @@ This repository continues the Hill Country Coffee client project begun in Week 1
 
 Briefly summarize the client need and the MVP you are building.
 
-[Write 2–3 sentences here.]
+The client needs a site that improves the web presence of the company. This involves creating a site that is more accessible, easy to navigate, and overall has easier usability for users.
 
 ---
 
 ## Live Development Site
 
 **GitHub Pages URL:**  
-[Paste the live development-site URL here.]
-
-Test this URL before submitting.
+[Live Site URL](https://aniolivarez.github.io/webworks-studio/hill-country-coffee/index.html)
 
 ---
 
@@ -34,42 +32,42 @@ Update this section using your Week 13 MVP.
 
 ### Complete
 
-- [ ]
-- [ ]
-- [ ]
+- [x] Site layout across all pages
+- [x] Responsive styling on entire site
+- [x] Accessible styling on entire site
 
 ### In Progress
 
-- [ ]
-- [ ]
+- [x] Brand shown through site design (set up systems for brand style)
+- [x] Client provided information implemented across site
 
 ### Known Issues / Dependencies
 
-- [ ]
-- [ ]
+- [x] Exact details for brand style (colors, sizes, corner rounding) not given
+- [x] Information for certain sections and descriptions was not provided
 
 ### Intentionally Deferred / Out of Scope
 
 -
-- ***
+- Online form for reservations
 
 ## Technology Used
 
 ### HTML
 
-[Describe your semantic structure approach.]
+Semantic HTML tags were used in order on site pages as needed, with elements such as div only being used when there was not a better semantic alternative.
 
 ### CSS
 
-[Describe your CSS approach/framework, if any.]
+CSS styles were organized in relation to where an element is on the site, with native elements being placed before custom classes. :root was used to set a system for implementing brand's wanted color palette.
 
 ### JavaScript
 
-[Describe any required interaction, or state that the MVP does not require JavaScript.]
+The MVP does not require vanilla Javascript.
 
 ### Additional Libraries
 
-[List only justified libraries, or write None.]
+Alpine.js was used on the menu page for sorting menu categories. This was to allow users easy navigation of a page that may otherwise take a long time to scroll through if only a specific category is wanted.
 
 ---
 
@@ -77,15 +75,15 @@ Update this section using your Week 13 MVP.
 
 Confirm what is already implemented before Week 15 QA.
 
-- [ ] Semantic HTML
-- [ ] Logical heading hierarchy
-- [ ] Keyboard-operable navigation
-- [ ] Visible focus
-- [ ] Accessible color contrast
-- [ ] Meaningful alternative-text decisions
-- [ ] Descriptive links/buttons
-- [ ] Responsive reflow
-- [ ] Accessible states/labels for custom interaction, if used
+- [x] Semantic HTML
+- [x] Logical heading hierarchy
+- [x] Keyboard-operable navigation
+- [x] Visible focus
+- [x] Accessible color contrast
+- [x] Meaningful alternative-text decisions
+- [x] Descriptive links/buttons
+- [x] Responsive reflow
+- [x] Accessible states/labels for custom interaction, if used
 
 ---
 
@@ -101,16 +99,16 @@ The project plan remains here:
 
 Before submitting:
 
-- [ ] All MVP pages exist.
-- [ ] Approved content is present.
-- [ ] Navigation works.
-- [ ] Responsive layout works at narrow, medium, and wide widths.
-- [ ] Required interaction works.
-- [ ] Major accessibility requirements are implemented.
-- [ ] I used multiple meaningful Git commits.
-- [ ] Backlog status is current.
-- [ ] The published GitHub Pages site works.
-- [ ] Known issues are documented above.
+- [x] All MVP pages exist.
+- [x] Approved content is present.
+- [x] Navigation works.
+- [x] Responsive layout works at narrow, medium, and wide widths.
+- [x] Required interaction works.
+- [x] Major accessibility requirements are implemented.
+- [x] I used multiple meaningful Git commits.
+- [x] Backlog status is current.
+- [x] The published GitHub Pages site works.
+- [x] Known issues are documented above.
 
 # WEEK 13 README
 
